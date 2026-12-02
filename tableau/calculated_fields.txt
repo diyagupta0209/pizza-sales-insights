@@ -1,0 +1,55 @@
+Connect Tableau to output/tableau_extract.csv (or to the v_sales view).
+The extract already stores Revenue, Hour, Weekday, and Week so the sheets below
+can be built from columns. Calculated fields are included for a live SQL connection
+where those columns are not precomputed.
+
+Calculated fields
+-----------------
+Revenue
+  [Quantity] * [Unit Price]
+
+Hour
+  DATEPART('hour', [Order Time])
+
+Weekday
+  DATENAME('weekday', [Order Date])
+
+Week
+  DATEPART('week', [Order Date])
+
+Order Revenue (level of detail, for AOV)
+  { FIXED [Order Id] : SUM([Revenue]) }
+
+Sheets
+------
+1. KPI banner
+   SUM(Revenue), COUNTD(Order Id), AVG([Order Revenue]), SUM(Quantity).
+   Titles: Total Revenue, Orders, Average Order Value, Pizzas Sold.
+
+2. Sales by category
+   Columns: SUM(Revenue). Rows: Category. Sort descending.
+   Label with revenue and percent of total.
+
+3. Sales by size
+   Columns: Size, sorted S, M, L, XL. Rows: SUM(Revenue) and SUM(Quantity) on a dual axis.
+
+4. Top revenue products
+   Rows: Sku (or Pizza Name), filtered to top 10 by SUM(Revenue). Horizontal bar.
+
+5. Hourly trend
+   Columns: Hour (continuous). Rows: SUM(Revenue) bars and COUNTD(Order Id) line, dual axis.
+   Peak lunch and dinner hours are the hours with the highest revenue.
+
+6. Weekday trend
+   Columns: Weekday, ordered Monday-Sunday. Rows: AVG daily revenue, or SUM(Revenue).
+
+7. Weekly trend
+   Columns: Week (continuous). Rows: SUM(Revenue) line.
+
+Dashboard
+---------
+Title: Pizza Sales Insights
+Top: KPI banner.
+Middle: category bar, size bars, top 10 SKUs.
+Bottom: hourly dual axis and weekday / weekly trend.
+Filters: Category, Size, Year-Month. Apply to all sheets that use the extract.

@@ -1,0 +1,11 @@
+sku,pizza_name,size,category,pizzas_sold,revenue,avg_selling_price
+Pepperoni (L),Pepperoni,L,Classic,2948,51590.0,17.5
+Deluxe (L),Deluxe,L,Classic,1942,38354.5,19.75
+BBQ Chicken (L),BBQ Chicken,L,Chicken,1703,36188.75,21.25
+Supreme (L),Supreme,L,Supreme,1637,34377.0,21.0
+Cheese (L),Cheese,L,Classic,2263,32813.5,14.5
+Chicken Bacon Ranch (L),Chicken Bacon Ranch,L,Chicken,1480,32560.0,22.0
+Pepperoni (M),Pepperoni,M,Classic,2211,30401.25,13.75
+Meat Lovers (L),Meat Lovers,L,Supreme,1298,28880.5,22.25
+Garden Veggie (L),Garden Veggie,L,Veggie,1451,27931.75,19.25
+Buffalo Chicken (L),Buffalo Chicken,L,Chicken,1263,26523.0,21.0

@@ -1,0 +1,16 @@
+category,size,pizzas_sold,revenue
+Chicken,S,3438,44662.25
+Chicken,M,4638,77522.25
+Chicken,L,6107,129943.0
+Chicken,XL,284,7455.0
+Classic,S,5821,62188.0
+Classic,M,7961,108837.0
+Classic,L,10557,183501.0
+Classic,XL,1020,22407.5
+Supreme,S,2843,37579.5
+Supreme,M,3863,65491.0
+Supreme,L,5065,109229.5
+Supreme,XL,601,15409.0
+Veggie,S,2913,35051.25
+Veggie,M,3868,59663.25
+Veggie,L,5034,98431.25
